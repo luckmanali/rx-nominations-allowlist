@@ -1,7 +1,7 @@
 {
   "tool": "rx-nominations",
-  "issuedAt": "2026-09-30T08:53:52.113Z",
-  "expiresAt": "2027-09-30T08:53:52.113Z",
+  "issuedAt": "2026-12-18T09:59:47.397Z",
+  "expiresAt": "2027-12-18T09:59:47.397Z",
   "devices": [
     {
       "id": "3c60c4878a2913c904b723ba75226c3701a6bd091ce4c0d4bac465778c169eff",
@@ -10,6 +10,10 @@
     {
       "id": "8b0461c96226fc9be7d4c4f898f4afe10c7746adebcfd5f3c8000764b252ebd8",
       "label": "Holroyd - workstation"
+    },
+    {
+      "id": "39be860ef4809ad029934793f1bbef67fc5b8c326d291e9409506658b8257622",
+      "label": "Holroyd - PC 3"
     }
   ]
 }
